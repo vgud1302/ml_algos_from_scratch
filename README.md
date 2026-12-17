@@ -1,6 +1,7 @@
 # ML Algorithms from Scratch
 
-Core machine learning algorithms implemented from scratch in NumPy and benchmarked against scikit-learn and PyTorch.
+Core ML algorithms written in NumPy, each benchmarked against
+scikit-learn (PyTorch for neural networks).
 
 ## Goals
 
@@ -10,10 +11,10 @@ Core machine learning algorithms implemented from scratch in NumPy and benchmark
 
 ## Algorithms
 
-| # | Algorithm | Dataset | Benchmark | Test R² (scratch / library) |
+| # | Algorithm | Dataset | Benchmark | Test score (scratch / library) |
 |---|---|---|---|---|
-| 1 | [Linear Regression](01_linear_regression/) | California Housing | scikit-learn | 0.5757 / 0.5758 |
-
+| 1 | [Linear Regression](01_linear_regression/) | California Housing | scikit-learn | R²: 0.5757 / 0.5758 |
+| 2 | [Logistic Regression](02_logistic_regression/) | student_pass.csv | scikit-learn | F1: 0.8038 / 0.8038 |
 ## Repository structure
 
 ```
@@ -21,6 +22,12 @@ ml_algos_from_scratch/
 ├── 01_linear_regression/
 │   ├── linear_reg_scratch.py   # implementation
 │   ├── compare.ipynb           # benchmark and plots
+│   ├── images/                 # saved figures
+│   └── README.md               # method, results and findings
+├── 02_logistic_regression/
+│   ├── logit_reg_scratch.py    # implementation
+│   ├── compare.ipynb           # benchmark and plots
+│   ├── student_pass.csv        # synthetic dataset
 │   ├── images/                 # saved figures
 │   └── README.md               # method, results and findings
 ├── requirements.txt
